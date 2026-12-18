@@ -60,10 +60,11 @@ abstract final class PortfolioData {
   // ── Contact (example values — update with your real profiles) ─────────────
   static const String email = 'yongsophanith18@gmail.com';
   static const String githubUrl = 'https://github.com/Nxth-67';
-  static const String githubLabel = 'github.com/SophanithYONG';
+  static const String githubLabel = 'github.com/Nxth-67';
   static const String linkedinUrl =
       'https://linkedin.com/in/sophanith-yong-696593411';
-  static const String linkedinLabel = 'linkedin.com/in/SophanithYONG';
+  static const String linkedinLabel =
+      'linkedin.com/in/sophanith-yong-696593411';
   static const String telegramUrl = 'https://t.me/icinthh';
   static const String telegramLabel = 't.me/icinthh';
 
